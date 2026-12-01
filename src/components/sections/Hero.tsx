@@ -39,14 +39,14 @@ export default function Hero({ role, status }: HeroProps) {
             <ArrowRight size={16} />
           </a>
 
-          <a
-            href="#"
-            download
-            className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-line bg-white px-6 text-[15px] font-medium text-ink transition-colors duration-150 hover:border-ink hover:bg-surface active:bg-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            <Download size={16} />
-            Download Resume
-          </a>
+        <a
+  href="/resume.pdf"
+  download="Muhammed-Faisal-Resume.pdf"
+  className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-line bg-white px-6 text-[15px] font-medium text-ink transition-colors duration-150 hover:border-ink hover:bg-surface active:bg-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+>
+  <Download size={16} />
+  Download Resume
+</a>
         </div>
       </div>
     </section>
